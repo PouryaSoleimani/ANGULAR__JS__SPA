@@ -65,7 +65,6 @@ app.controller('AddPersonController',
               console.log(err)
             })
         }
-
       }
 
     }
