@@ -2,17 +2,7 @@
   <!-- FIRST NAME -->
   <div class="input__field">
     <label for="firstname">Firstname:</label>
-    <input
-      ng-change="firstNameLogger()"
-      ng-class="{'valid_input': myForm.firstname.$valid}"
-      type="text"
-      ng-required="true"
-      ng-minlength="4"
-      ng-maxlength="20"
-      ng-model="user.firstname"
-      name="firstname"
-      placeholder="firstname"
-    />
+    <input ng-change="firstNameLogger()" ng-class="{'valid_input': myForm.firstname.$valid}" type="text" ng-required="true" ng-minlength="4" ng-maxlength="20" ng-model="user.firstname" name="firstname" placeholder="firstname" />
     <div class="flex">
       &nbsp;
       <span class="badge" ng-if="myForm.firstname.$pristine">IS PRISTINE</span>
@@ -22,53 +12,30 @@
       <span class="badge" ng-if="myForm.firstname.$valid">IS VALID</span>
       <span class="badge" ng-if="myForm.firstname.$invalid">IS INVALID</span>
     </div>
-      <p
-        class="form__error"
-        ng-if="!vm.isFormSubmitted && myForm.firstname.$touched && myForm.firstname.$invalid  && myForm.firstname.$error.required"
-      >
-        Firstname is Required 
-      </p>
-      <p
-        class="form__error"
-        ng-if="!vm.isFormSubmitted && myForm.firstname.$touched && myForm.firstname.$invalid && myForm.firstname.$error.maxlength"
-      >
-        Max Character is 20
-      </p>
+    <p class="form__error" ng-if="!vm.isFormSubmitted && myForm.firstname.$touched && myForm.firstname.$invalid  && myForm.firstname.$error.required">
+      Firstname is Required
+    </p>
+    <p class="form__error" ng-if="!vm.isFormSubmitted && myForm.firstname.$touched && myForm.firstname.$invalid && myForm.firstname.$error.maxlength">
+      Max Character is 20
+    </p>
   </div>
-    <i class="ph-fill ph-seal-check" ng-if="myForm.firstname.$valid"></i>
+  <i class="ph-fill ph-seal-check" ng-if="myForm.firstname.$valid"></i>
   </div>
   <space></space>
 
   <!-- LAST NAME -->
   <div class="input__field">
     <label for="lastname">Lastname:</label>
-    <input
-      ng-class="{'valid_input': myForm.lastname.$valid}"
-      type="text"
-      ng-required="true"
-      ng-minlength="5"
-      name="lastname"
-      placeholder="Lastname"
-      ng-model="user.lastname"
-    />
+    <input ng-class="{'valid_input': myForm.lastname.$valid}" type="text" ng-required="true" ng-minlength="5" name="lastname" placeholder="Lastname" ng-model="user.lastname" />
     <p class="form__error" ng-if="!vm.isFormSubmitted && myForm.lastname.$touched && myForm.lastname.$invalid">Lastname is Required</p>
     <i class="ph-fill ph-seal-check err" ng-if="myForm.lastname.$valid"></i>
   </div>
   <space></space>
- 
+
   <!-- AGE -->
   <div class="input__field">
     <label for="age">Age:</label>
-    <input
-      ng-class="{'valid_input': myForm.age.$valid}"
-      ng-minlength="1"
-      ng-maxlength="2"
-      ng-required="true"
-      type="text"
-      name="age"
-      placeholder="Age"
-      ng-model="user.age"
-    />
+    <input ng-class="{'valid_input': myForm.age.$valid}" ng-minlength="1" ng-maxlength="2" ng-required="true" type="text" name="age" placeholder="Age" ng-model="user.age" />
     <p class="form__error" ng-if="!vm.isFormSubmitted && myForm.age.$touched && myForm.age.$invalid">Please Enter a valid Age</p>
     <i class="ph-fill ph-seal-check" ng-if="myForm.age.$valid"></i>
   </div>

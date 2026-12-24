@@ -69,4 +69,10 @@ app.controller('AddPersonController',
       }
 
     }
+
+    $scope.logger = function () {
+      console.log('TEXT TEXT')
+    }
+
+    $scope.logger()
   }) 
